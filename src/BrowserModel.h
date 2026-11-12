@@ -92,6 +92,8 @@ public:
     std::string addTab(const std::string& spaceID, const std::string& url,
                        double now, const std::string& sessionID = "");
     bool selectTab(const std::string& id, double now);
+    // A remembered selection in a hidden Space is not a presented page.
+    bool pageSelected(const std::string& id, bool covered) const;
     bool selectSpace(const std::string& id, double now);
     bool closeTab(const std::string& id, double now);
     // Restores the most recently closed tab and selects it; returns its ID or "".
