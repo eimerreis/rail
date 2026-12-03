@@ -1,11 +1,11 @@
 {
   "platform": "macosarm64",
   "channel": "stable",
-  "cef_version": "156.0.15+gcf671c0+chromium-156.0.8078.80",
-  "chromium_version": "156.0.8078.80",
+  "cef_version": "158.0.7+g8900448+chromium-158.0.8127.108",
+  "chromium_version": "158.0.8127.108",
   "index_url": "https://cef-builds.spotifycdn.com/index.json",
-  "archive_url": "https://cef-builds.spotifycdn.com/cef_binary_156.0.15%2Bgcf671c0%2Bchromium-156.0.8078.80_macosarm64_minimal.tar.bz2",
-  "archive": "cef_binary_156.0.15+gcf671c0+chromium-156.0.8078.80_macosarm64_minimal.tar.bz2",
-  "size": 135024501,
-  "sha1": "bcdd1877edb300b0fb91d8f71c0b14aae256cd0f"
+  "archive_url": "https://cef-builds.spotifycdn.com/cef_binary_158.0.7%2Bg8900448%2Bchromium-158.0.8127.108_macosarm64_minimal.tar.bz2",
+  "archive": "cef_binary_158.0.7+g8900448+chromium-158.0.8127.108_macosarm64_minimal.tar.bz2",
+  "size": 140860980,
+  "sha1": "065a3f6ef3b792f634a000043e66904435a40b9f"
 }
