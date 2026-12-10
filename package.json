@@ -16,7 +16,7 @@
     "prepare": "node scripts/install-hooks.mjs"
   },
   "devDependencies": {
-    "@changesets/cli": "3.0.3",
-    "@changesets/parse": "1.0.0"
+    "@changesets/cli": "3.1.0",
+    "@changesets/parse": "1.1.0"
   }
 }
